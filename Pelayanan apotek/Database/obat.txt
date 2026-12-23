@@ -1,0 +1,5 @@
+Paracetamol 500 mg|5000|2
+Amoxicillin 500 mg|7000|50
+Vitamin C 500 mg|1500|74
+Antasida|8000|18
+Obat Batuk Sirup|19000|17
